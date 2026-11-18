@@ -4,6 +4,14 @@ All notable changes to Tessera are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 0.3.12 — 2026-11-18
+
+Patch — allow fresco 0.17.x (`~> 0.17.0` added to the version
+constraint). Nothing in Tessera changes: 0.17 only keeps a copy of a viewer
+element as the server rendered it, for Etcher's offline mode — the
+stage/layer API Tessera uses is untouched. Also moves the lock off
+advisory-flagged plug 1.20.3.
+
 ## 0.3.11 — 2026-11-11
 
 Patch — allow fresco 0.16.x (`~> 0.16.0` added to the version
