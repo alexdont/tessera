@@ -4,6 +4,17 @@ All notable changes to Tessera are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 0.3.13 — 2026-12-02
+
+Patch — the fresco requirement is open to the end of 0.x (`>= 0.17.0 and
+< 1.0.0`, with the older lines still named). Until now every fresco minor
+needed a Tessera release that named it before a host could install it.
+Fresco keeps its 0.x releases additive, so a new one now reaches a host
+through `mix deps.update fresco` alone; a breaking fresco would be 1.0.0,
+which this does not admit. Nothing in Tessera changes. Also moves the
+lock off the Phoenix and LiveView versions with open advisories (the lock
+is not part of the package).
+
 ## 0.3.12 — 2026-11-18
 
 Patch — allow fresco 0.17.x (`~> 0.17.0` added to the version
