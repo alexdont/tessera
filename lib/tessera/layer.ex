@@ -117,7 +117,7 @@ defmodule Tessera.Layer do
   attaches.
   """
   def layer(assigns) do
-    sources_json = Jason.encode!(assigns.sources)
+    sources_json = JSON.encode!(assigns.sources)
 
     layer_id =
       case assigns.id do

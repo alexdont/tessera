@@ -4,6 +4,14 @@ All notable changes to Tessera are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project
 adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- **Elixir's built-in `JSON` instead of Jason.** The layer encodes its tile sources with
+  `JSON` (Elixir 1.18+, already this package's floor), and `jason` is no
+  longer a dependency.
+
 ## 0.3.13 — 2026-12-02
 
 Patch — the fresco requirement is open to the end of 0.x (`>= 0.17.0 and
