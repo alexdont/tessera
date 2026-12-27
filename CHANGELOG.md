@@ -6,6 +6,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## 0.3.14 — 2026-12-27
+
 ### Changed
 
 - **Elixir's built-in `JSON` instead of Jason.** The layer encodes its tile sources with
